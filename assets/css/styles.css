@@ -567,6 +567,21 @@ a { color: var(--green-deep); }
 .footer-social svg { width: 20px; height: 20px; flex: none;
   fill: none; stroke: currentColor; stroke-width: 1.6; }
 
+/* Verwijzing naar de cateringtak, die een eigen site heeft. Het blokje moet
+   opvallen tussen de rest van de voet, zonder een tweede knop te worden. */
+.footer-catering { margin: 16px 0 0; }
+.footer-catering a { display: block; text-decoration: none; border-radius: var(--radius-s);
+  padding: 11px 14px; background: rgba(255, 255, 255, .12);
+  border: 1px solid rgba(255, 255, 255, .28);
+  transition: background .2s var(--ease), border-color .2s var(--ease); }
+.footer-catering a:hover, .footer-catering a:focus-visible {
+  background: rgba(255, 255, 255, .2); border-color: rgba(255, 255, 255, .5); }
+.footer-catering strong { display: block; font-family: var(--ff-display); font-weight: 600;
+  font-size: 1.02rem; }
+.footer-catering strong::after { content: " ↗"; font-weight: 400; opacity: .75; }
+.footer-catering span { display: block; margin-top: 2px; font-size: .86rem;
+  color: var(--green-soft); line-height: 1.45; }
+
 /* KvK/BTW: real numbers, so they read as plain text — the dotted "fill me in"
    rule that used to sit here is gone. */
 .site-footer__num { font-variant-numeric: tabular-nums; white-space: nowrap; }
@@ -627,6 +642,15 @@ a { color: var(--green-deep); }
   width: fit-content; transition: color .2s var(--ease), transform .2s var(--ease); }
 .panel__nav a:hover { color: var(--orange-deep); transform: translateX(8px); }
 .panel__nav a[aria-current="page"] { color: var(--orange-deep); }
+
+/* Catering heeft een eigen site. In het menu krijgt die regel het adres eronder,
+   zodat duidelijk is dat je de site verlaat. De pijl staat achter het woord zelf,
+   niet onder het adres, dus die zit in de markup en niet in een ::after. */
+.panel__nav-ext { line-height: 1.1; }
+.panel__nav-ext__pijl { font-size: .55em; vertical-align: .45em; opacity: .7;
+  margin-left: .15em; }
+.panel__nav-ext__url { display: block; font-family: var(--ff-body); font-size: .78rem;
+  font-weight: 700; letter-spacing: .04em; color: var(--ink-soft); margin-top: 1px; }
 .panel__foot { margin-top: auto; padding-top: 2em; display: grid; gap: 12px; justify-items: start; }
 .panel__foot .btn { width: 100%; }
 
@@ -636,6 +660,33 @@ a { color: var(--green-deep); }
 .js .reveal { opacity: 0; transform: translateY(22px);
   transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .js .reveal.is-in { opacity: 1; transform: none; }
+
+/* ---------- 17b. Catering (eigen site) ----------
+   De cateringtak heeft een eigen website. Dit blok verwijst daarnaartoe en
+   moet opvallen zonder de reserveringsknop te overstemmen, dus: warme vlakken,
+   geen schreeuwende kleur, en de beeldkolom valt onder 860px weg. */
+.catering-promo { background: var(--cream-2); }
+.catering-promo__box {
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(22px, 4vw, 52px);
+  align-items: center; background: var(--white); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: clamp(24px, 3.4vw, 46px); overflow: hidden;
+}
+.catering-promo__box .title { margin-bottom: .3em; }
+.catering-promo__lijst { margin: 1.1em 0 0; padding-left: 1.15em; color: var(--ink-soft); }
+.catering-promo__lijst li { margin-bottom: .35em; }
+.catering-promo__lijst li::marker { color: var(--green-mid); }
+.catering-promo__klein { margin-top: 1.1em; font-size: .92rem; color: var(--ink-soft); }
+.catering-promo__beeld { display: block; border-radius: var(--radius-s); overflow: hidden;
+  background: var(--sand); }
+.catering-promo__beeld img { display: block; width: 100%; height: 100%; max-height: 420px;
+  object-fit: cover; transition: transform .5s var(--ease); }
+.catering-promo__beeld:hover img, .catering-promo__beeld:focus-visible img {
+  transform: scale(1.04); }
+@media (max-width: 860px) {
+  .catering-promo__box { grid-template-columns: 1fr; }
+  .catering-promo__beeld { order: -1; }
+  .catering-promo__beeld img { max-height: 230px; }
+}
 
 /* ---------- 18. Responsive ---------- */
 

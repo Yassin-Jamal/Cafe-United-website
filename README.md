@@ -86,3 +86,18 @@ Alles verdwijnt vanzelf na de datum in `KERST.toonTot`. **Het hele
 kerstonderdeel weghalen:** de twee regels per pagina, de drie bestanden
 hierboven en `assets/img/logo-kerst.png` plus `assets/img/kerstmenu.jpg`.
 `styles.css`, `main.js` en de pagina-inhoud zijn voor kerst niet gewijzigd.
+
+## United Catering
+
+De cateringtak heeft een eigen site, **unitedcatering.nl**, met een eigen
+mailadres (info@unitedcatering.nl). Op deze site staat alleen de verwijzing
+ernaartoe, op vier plekken:
+
+- in het menu onder Events, met het adres eronder (`.panel__nav-ext`);
+- in de voet van elke pagina (`.footer-catering`);
+- een eigen blok op de homepage (`.catering-promo`);
+- in de cateringkaart op de eventspagina, bij Goed om te weten op de
+  reserveringspagina en als blok op de contactpagina.
+
+Alle verwijzingen openen in een nieuw tabblad. Verandert het adres, dan is
+`grep -rn unitedcatering.nl *.html` genoeg om ze allemaal te vinden.
