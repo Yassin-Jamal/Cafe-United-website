@@ -23,11 +23,11 @@
   /* Opening hours, indexed by JS getDay() (0 = Sunday).
      Minutes from midnight; a close past 1440 runs into the next day. */
   var HOURS = [
-    { open: 15 * 60, close: 24 * 60 + 60 },   // zondag    15:00 - 01:00
-    { open: 15 * 60, close: 24 * 60 + 60 },   // maandag   15:00 - 01:00
-    { open: 15 * 60, close: 24 * 60 + 60 },   // dinsdag   15:00 - 01:00
-    { open: 15 * 60, close: 24 * 60 + 60 },   // woensdag  15:00 - 01:00
-    { open: 15 * 60, close: 24 * 60 + 60 },   // donderdag 15:00 - 01:00
+    { open: 15 * 60, close: 23 * 60 },   // zondag    15:00 - 23:00
+    { open: 15 * 60, close: 23 * 60 },   // maandag   15:00 - 23:00
+    { open: 15 * 60, close: 23 * 60 },   // dinsdag   15:00 - 23:00
+    { open: 15 * 60, close: 23 * 60 },   // woensdag  15:00 - 23:00
+    { open: 15 * 60, close: 23 * 60 },   // donderdag 15:00 - 23:00
     { open: 15 * 60, close: 24 * 60 + 150 },  // vrijdag   15:00 - 02:30
     { open: 15 * 60, close: 24 * 60 + 150 }   // zaterdag  15:00 - 02:30
   ];
@@ -116,11 +116,11 @@
      good, set KITCHEN_TEMP to null.
      ------------------------------------------------------------------ */
   var KITCHEN = [
-    24 * 60 + 30,   // zondag    00:30
-    24 * 60 + 30,   // maandag   00:30
-    24 * 60 + 30,   // dinsdag   00:30
-    24 * 60 + 30,   // woensdag  00:30
-    24 * 60 + 30,   // donderdag 00:30
+    22 * 60 + 30,   // zondag    22:30
+    22 * 60 + 30,   // maandag   22:30
+    22 * 60 + 30,   // dinsdag   22:30
+    22 * 60 + 30,   // woensdag  22:30
+    22 * 60 + 30,   // donderdag 22:30
     24 * 60 + 90,   // vrijdag   01:30
     24 * 60 + 90    // zaterdag  01:30
   ];
